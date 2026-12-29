@@ -74,7 +74,7 @@ only asynchronous runtime. NestJS business services never import a provider SDK.
 
 ## Requirements
 
-- Node.js 20.9 or newer (verified with Node 24)
+- Use Node.js 24 for local development to match CI and the Docker images. The pinned pnpm and Prisma versions together require Node.js 22.13+ on the 22.x line or Node.js 24 and later.
 - pnpm 11.16.0
 - Docker Desktop with Docker Compose v2
 

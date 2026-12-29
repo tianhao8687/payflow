@@ -5,7 +5,7 @@
   "description": "PayFlow full-stack payment system monorepo",
   "packageManager": "pnpm@11.16.0",
   "engines": {
-    "node": ">=20.9.0",
+    "node": "^22.13.0 || >=24.0.0",
     "pnpm": ">=11.0.0"
   },
   "scripts": {
