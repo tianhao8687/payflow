@@ -19,15 +19,15 @@
     "typecheck": "tsc --noEmit && tsc -p tsconfig.seed.json"
   },
   "dependencies": {
-    "@prisma/adapter-pg": "7.9.1",
-    "@prisma/client": "7.9.1",
+    "@prisma/adapter-pg": "7.10.1",
+    "@prisma/client": "7.10.1",
     "bcryptjs": "3.0.3",
     "pg": "8.23.0"
   },
   "devDependencies": {
     "@types/pg": "8.21.0",
     "dotenv": "17.4.2",
-    "prisma": "7.9.1",
+    "prisma": "7.10.1",
     "tsx": "4.23.12",
     "typescript": "^5.9.3"
   }

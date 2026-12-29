@@ -14,3 +14,11 @@ allowBuilds:
 
 minimumReleaseAgeExclude:
   - bullmq@6.1.0
+
+# These releases pin older transitive dependencies. Limit each fix to its parent.
+overrides:
+  '@nestjs/platform-express@11.1.29>multer': 2.5.0
+  '@prisma/config@7.10.1>effect': 3.22.1
+  'prisma@7.10.1>mysql2': 3.25.0
+  'bullmq@6.1.0>cron-parser': 5.10.1
+  'bullmq@6.1.0>semver': 7.8.6
